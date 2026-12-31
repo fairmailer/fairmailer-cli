@@ -1,0 +1,38 @@
+{
+  "name": "fairmailer-cli",
+  "version": "0.1.0",
+  "description": "Official zero-dependency CLI for the FairMailer transactional email API.",
+  "type": "module",
+  "bin": {
+    "fairmailer": "bin/fairmailer.mjs"
+  },
+  "files": [
+    "bin/fairmailer.mjs",
+    "lib/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "fairmailer",
+    "cli",
+    "email",
+    "email-api",
+    "transactional-email",
+    "dns",
+    "webhooks"
+  ],
+  "license": "MIT",
+  "homepage": "https://fairmailer.com/docs/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fairmailer/fairmailer-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fairmailer/fairmailer-cli/issues"
+  }
+}
